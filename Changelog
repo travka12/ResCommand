@@ -1,0 +1,11 @@
+Changelog
+
+v1.0.0
+- Initial release
+- Added `.res` client command (aliases: `.respawn`, `.revive`)
+- Added 180-second round-start time window
+- Added configurable respawn role (default: `ClassD`)
+- Added per-round usage limit (default: `1`)
+- Added warhead detonation check
+- Added configurable hint messages with rich text colors
+- Added console logging for every usage
