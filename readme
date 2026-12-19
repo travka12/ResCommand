@@ -1,6 +1,6 @@
 # ResCommand
 
-A lightweight Exiled plugin for **SCP: Secret Laboratory** that adds a `.res` client command, allowing dead players to respawn during the first * minutes of a round. During the first * minutes of a round (* = `window_seconds` in config)
+A lightweight Exiled plugin for **SCP: Secret Laboratory** that adds a `.res` client command, allowing dead players to respawn during the first * minutes of a round (* = `window_seconds` in config)
 
 ## Features
 
