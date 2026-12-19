@@ -1,0 +1,73 @@
+# ResCommand
+
+A lightweight Exiled plugin for **SCP: Secret Laboratory** that adds a `.res` client command, allowing dead players to respawn during the first * minutes of a round.
+
+## Features
+
+- `.res` command (aliases: `.respawn`, `.revive`)
+- Time-limited: available only during the first 180 seconds of a round
+- Configurable respawn role (default: `ClassD`)
+- Configurable per-round usage limit (default: `1`)
+- Blocks usage after warhead detonation
+- Configurable messages with Unity rich text color tags
+- Logs every usage to the server console
+
+## Requirements
+
+- SCP:SL **14.2.9**
+- Exiled **9.15.3**
+
+## Installation
+
+1. Place `ResCommand.dll` into:
+   ```
+   .config/SCP Secret Laboratory/EXILED/Plugins/<port>/
+   ```
+2. Restart the server.
+3. On first launch, the config will be generated at:
+   ```
+   .config/EXILED/Configs/Plugins/res_command/<port>.yml
+   ```
+
+## Configuration
+
+```yaml
+is_enabled: true
+debug: false
+window_seconds: 180
+max_uses_per_round: 1
+respawn_role: ClassD
+block_during_warhead: true
+success_message: <color=#00FF7F>Вы возродились!</color>
+window_ended_message: <color=#FF5555>Время на .res истекло (3 минуты с начала раунда).</color>
+limit_message: <color=#FF5555>Вы исчерпали лимит .res на этот раунд.</color>
+alive_message: <color=#FFAA00>Вы ещё живы.</color>
+no_round_message: <color=#FFAA00>Раунд ещё не начался.</color>
+warhead_message: <color=#FF5555>Боеголовка уже запущена, возрождение недоступно.</color>
+message_duration: 5
+```
+
+### Options
+
+| Option | Default | Description |
+|---|---|---|
+| `is_enabled` | `true` | Enable or disable the plugin. |
+| `debug` | `false` | Enable debug logs. |
+| `window_seconds` | `180` | Time window (in seconds) from round start during which `.res` is available. |
+| `max_uses_per_round` | `1` | Maximum `.res` uses per player per round. |
+| `respawn_role` | `ClassD` | Role the player respawns as. |
+| `block_during_warhead` | `true` | Block `.res` after warhead detonation. |
+| `message_duration` | `5` | Duration (in seconds) of hint messages. |
+
+## Usage
+
+In the in-game client console (`~`):
+
+```
+.res
+```
+
+- Only works if you are dead (spectator).
+- Only works within the first 3 minutes of the round.
+- Only works if the warhead has not been detonated.
+- Limited to 1 use per round by default.
