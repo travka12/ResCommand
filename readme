@@ -34,7 +34,7 @@ A lightweight Exiled plugin for **SCP: Secret Laboratory** that adds a `.res` cl
 ```yaml
 is_enabled: true
 debug: false
-window_seconds: 180
+window_seconds: 300*
 max_uses_per_round: 1
 respawn_role: ClassD
 block_during_warhead: true
@@ -53,7 +53,7 @@ message_duration: 5
 |---|---|---|
 | `is_enabled` | `true` | Enable or disable the plugin. |
 | `debug` | `false` | Enable debug logs. |
-| `window_seconds` | `180` | Time window (in seconds) from round start during which `.res` is available. |
+| `window_seconds` | `300*` | Time window (in seconds) from round start during which `.res` is available. |
 | `max_uses_per_round` | `1` | Maximum `.res` uses per player per round. |
 | `respawn_role` | `ClassD` | Role the player respawns as. |
 | `block_during_warhead` | `true` | Block `.res` after warhead detonation. |
